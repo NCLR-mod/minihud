@@ -1,0 +1,21 @@
+{
+  "minihud.setting.coords": "坐标",
+  "minihud.setting.block_pos": "方块坐标",
+  "minihud.setting.chunk_pos": "区块坐标",
+  "minihud.setting.facing": "朝向",
+  "minihud.setting.yaw_pitch": "偏航与俯仰",
+  "minihud.setting.biome": "生物群系",
+  "minihud.setting.dimension": "维度",
+  "minihud.setting.light": "光照等级",
+  "minihud.setting.day_time": "世界时间",
+  "minihud.setting.game_time": "游戏总时间",
+  "minihud.setting.speed": "速度",
+  "minihud.setting.fps": "帧率",
+  "minihud.setting.ping": "延迟",
+  "minihud.setting.difficulty": "难度",
+  "minihud.setting.looking_at": "准星方块",
+  "minihud.setting.position": "信息位置",
+  "minihud.setting.position.left": "左上角",
+  "minihud.setting.position.right": "右上角",
+  "minihud.setting.background": "背景"
+}

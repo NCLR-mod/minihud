@@ -1,0 +1,15 @@
+id = "minihud"
+name = "MiniHUD"
+version = "0.1.0"
+description = "A MiniHUD port for Horizon: configurable info lines (coordinates, chunk, facing, biome, light, time, speed, FPS, ping, difficulty, looking-at block) and a chunk-border world renderer. A port of masa's MiniHUD to the Horizon mod API."
+authors = ["MiniHUD port for Horizon"]
+license = "LGPL-3.0-only"
+credits = "Original MiniHUD by masa; ported to Horizon."
+homepage = "https://github.com/maruohon/minihud"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "0a04ab5cad5ca74b91d8110848ec37d81ca05cb1b5591e026fc4548090c9e64b8d488bb368f25afc416f01df90f8f051f22905cddd3302abea427e7e64b67c93"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

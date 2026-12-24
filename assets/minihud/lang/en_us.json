@@ -1,0 +1,21 @@
+{
+  "minihud.setting.coords": "Coordinates",
+  "minihud.setting.block_pos": "Block position",
+  "minihud.setting.chunk_pos": "Chunk position",
+  "minihud.setting.facing": "Facing",
+  "minihud.setting.yaw_pitch": "Yaw and pitch",
+  "minihud.setting.biome": "Biome",
+  "minihud.setting.dimension": "Dimension",
+  "minihud.setting.light": "Light level",
+  "minihud.setting.day_time": "Time of day",
+  "minihud.setting.game_time": "Total game time",
+  "minihud.setting.speed": "Speed",
+  "minihud.setting.fps": "FPS",
+  "minihud.setting.ping": "Ping",
+  "minihud.setting.difficulty": "Difficulty",
+  "minihud.setting.looking_at": "Looking at",
+  "minihud.setting.position": "Info position",
+  "minihud.setting.position.left": "Top left",
+  "minihud.setting.position.right": "Top right",
+  "minihud.setting.background": "Background"
+}
