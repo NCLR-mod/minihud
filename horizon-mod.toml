@@ -1,7 +1,7 @@
 id = "minihud"
 name = "MiniHUD"
 version = "0.1.0"
-description = "A MiniHUD port for Horizon: configurable info lines (coordinates, chunk, facing, biome, light, time, speed, FPS, ping, difficulty, looking-at block) and a chunk-border world renderer. A port of masa's MiniHUD to the Horizon mod API."
+description = "MiniHUD 26.4 port for Horizon: 64 configurable info lines, 45 renderer toggles, 23 structure overlays, MaLiLib-style config screen with search and reset, H / H+C and per-option hotkeys, /minihud commands, minihud-seed, tooltip extensions, Shift previews and Servux-aware overlays."
 authors = ["MiniHUD port for Horizon"]
 license = "LGPL-3.0-only"
 credits = "Original MiniHUD by masa; ported to Horizon."
@@ -11,5 +11,5 @@ side = "client"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "0a04ab5cad5ca74b91d8110848ec37d81ca05cb1b5591e026fc4548090c9e64b8d488bb368f25afc416f01df90f8f051f22905cddd3302abea427e7e64b67c93"
+sha512 = "ff996a549c83cf3990735904fff86d940d5cf62c2ea23a35e4692c82c63a27788503b9f05f196b018dd4d059fbb5e1ac55ab6a9606267f7794bf8a620a1b8be7"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

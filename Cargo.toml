@@ -5,7 +5,7 @@ edition = "2024"
 publish = false
 
 [dependencies]
-horizon-mod-api = { path = "../horizon/crates/horizon-mod-api" }
+horizon-mod-api = { path = "/Users/tiaolou/horizon/crates/horizon-mod-api" }
 log = "0.4"
 
 [package.metadata.horizon]
